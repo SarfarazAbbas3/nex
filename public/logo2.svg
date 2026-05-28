@@ -1,0 +1,19 @@
+<svg width="220" height="60" viewBox="0 0 220 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="logoGradient" x1="0" y1="0" x2="220" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6" />
+      <stop offset="60%" stop-color="#8B5CF6" />
+      <stop offset="100%" stop-color="#EC4899" />
+    </linearGradient>
+    <linearGradient id="globeGradient" x1="0" y1="0" x2="60" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE" />
+      <stop offset="100%" stop-color="#6366F1" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="220" height="60" rx="16" fill="#0f172a" />
+  <circle cx="30" cy="30" r="18" fill="url(#globeGradient)" />
+  <path d="M25 18 A12 12 0 0 1 35 42" stroke="#fff" stroke-width="2" fill="none" />
+  <path d="M18 30 H42" stroke="#fff" stroke-width="2" />
+  <path d="M30 12 V48" stroke="#fff" stroke-width="2" />
+  <text x="64" y="36" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="800" fill="url(#logoGradient)">NEXLIO</text>
+</svg>
